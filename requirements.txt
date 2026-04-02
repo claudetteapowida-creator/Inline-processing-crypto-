@@ -1,0 +1,30 @@
+# ============================================================
+# BTC Elite Trading Terminal v5.3 — Python Dependencies
+# Windows 11 / Linux / macOS — Python 3.11+
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# --- Web framework ---
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# --- WebSocket client (Binance streams) ---
+# Compatible with websockets >= 12.0 (including 16.x).
+websockets>=12.0
+
+# --- HTTP async (REST fallback + notifications) ---
+aiohttp>=3.9.5
+
+# --- Data processing + indicators ---
+pandas>=2.2.2
+numpy>=1.26.4
+
+# --- Config management ---
+pydantic>=2.7.1
+pydantic-settings>=2.2.1
+
+# --- Database (SQLModel + async SQLite/PostgreSQL) ---
+sqlmodel>=0.0.18
+sqlalchemy[asyncio]>=2.0.30
+aiosqlite>=0.20.0          # async SQLite driver (dev/default)
+# asyncpg>=0.29.0          # uncomment for PostgreSQL production
